@@ -1,0 +1,6 @@
+boto3==1.28.0
+requests==2.31.0
+dnspython==2.3.0
+python-whois==0.8.0
+# theharvester  # Would need custom packaging
+# apify-client==1.6.1  # Uncomment for Apify
